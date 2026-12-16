@@ -1,6 +1,6 @@
-[![Peng Qixuan · Software Engineering · AI × Education](./cover.svg)](https://pqx-666.github.io/)
+[![Chenxuan · Software Engineering · AI × Education](./cover.svg)](https://pqx-666.github.io/)
 
-# 你好，我是彭启轩
+# 你好，我是辰轩
 
 我在西南科技大学学软件工程，关注 **AI 与教育**。我喜欢把学习时卡住的地方做成小工具。比如，背过的词换个句子就认不出，我就把同一词根的单词连成一张网。学完一门课还不知道它有什么用，我就从一次网页点击开始，画出各门课之间的联系。
 
